@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ôn tập Tin học 6 cuối kì 1</title>
+<style>
+:root{color-scheme:light;box-sizing:border-box;--bg:#f2f5f9;--card:#fff;--ink:#1c2530;--acc:#2b59c3;--line:#d0dbee;--ok:#d5efd6;--no:#f8d7d3;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#12161d;--card:#1c222d;--ink:#e9eff7;--acc:#6d98f5;--line:#2e384b;--ok:#1f4426;--no:#53251f}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#12161d;--card:#1c222d;--ink:#e9eff7;--acc:#6d98f5;--line:#2e384b;--ok:#1f4426;--no:#53251f}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding:16px}
+h1{font-size:1.3rem;color:var(--acc);margin:0 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+button{display:block;width:100%;margin:8px 0;padding:12px;font:inherit;text-align:left;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:10px;cursor:pointer}
+button.ok{background:var(--ok)}button.no{background:var(--no)}button:disabled{cursor:default;color:var(--ink)}
+.main{background:var(--acc);color:var(--card);border:0;text-align:center;font-weight:700}
+small{opacity:.75}details{margin-top:8px}summary{cursor:pointer;color:var(--acc)}
+</style>
+</head>
+<body><main><h1>💻 Ôn tập Tin học 6 cuối kì 1</h1><div id="app"></div></main>
+<script>
+// [câu hỏi, đáp án đúng, sai, sai, sai]
+const mc=[
+["Mỗi website bắt buộc phải có?","Một địa chỉ truy cập","Địa chỉ trụ sở của đơn vị sở hữu","Địa chỉ thư điện tử","Tên cá nhân hoặc tổ chức sở hữu"],
+["Địa chỉ trang web nào sau đây là hợp lệ?","https://www.tienphong.vn","http:www.tienphong.vn","www//tienphong.vn","http:\\www.tienphong.vn"],
+["Để tìm kiếm thông tin về virus Corona, em sử dụng từ khóa nào sau đây để thu hẹp phạm vi tìm kiếm nhất?","“Virus Corona”","“Virus” + “Corona”","Virus Corona","Corona"],
+["Phương án nào sau đây là đúng với khái niệm của Website?","Website là tập hợp các trang web liên quan được truy cập thông qua 1 địa chỉ.","Website là tập hợp các trang web liên quan.","Website là tập hợp các trang web liên quan được truy cập thông qua nhiều địa chỉ","Website là trang web liên quan được truy cập thông qua 1 địa chỉ."],
+["Sử dụng máy tìm kiếm em sẽ được kết quả là gì?","Danh sách liên kết trỏ đến các trang Web có chứa từ khóa.","Nội dung thông tin cần tìm kiếm trên một trang Web","Danh sách địa chỉ các trang Web có chứa thông tin cần tìm","Danh sách liên kết dạng văn bản"],
+["Vật mang tin là?","Phương tiện được dùng để lưu trữ và truyền tải thông tin","Máy tính","Thông tin","Dữ liệu"],
+["Phần mềm giúp người sử dụng truy cập các trang web trên Internet gọi là gì?","Trình duyệt web","Địa chỉ web","Công cụ tìm kiếm","Website"],
+["Phát biểu nào sau đây mô tả đúng về từ khóa khi thực hiện tìm kiếm thông tin trên Internet?","Một từ hoặc cụm từ liên quan đến nội dung cần tìm kiếm do người sử dụng cung cấp","Một tập hợp các từ mà máy tìm kiếm quy định trước đối với người sử dụng","Một biểu tượng trong máy tìm kiếm đã được quy định trước","Một tập hợp các từ mang ý nghĩa và được chọn ngẫu nhiên do người sử dụng cung cấp"],
+["Để tạo một hộp thư điện tử mới, người sử dụng thực hiện điều nào sau đây?","Đăng ký dịch vụ thư điện tử qua các nhà cung cấp dịch vụ Internet hoặc thông qua các địa chỉ website miễn phí trên Internet tại bất kỳ đâu trên thế giới","Chờ sự cho phép của cơ quan quản lý dịch vụ Internet","Cam kết không tạo thêm một hộp thư mới","Khai thác ít nhất một dịch vụ khác trên Internet"],
+["Dữ liệu được máy tính lưu trữ dưới dạng nào?","Dãy bit","Thông tin","Số thập phân","Các kí tự"],
+["Quá trình xử lí thông tin gồm mấy hoạt động cơ bản?","4","1","2","3"],
+["Đặc điểm nào sau đây không phải là ưu điểm của thư điện tử?","Có thể gửi và nhận thư mà không gặp phiền phức gì","Gửi và nhận thư nhanh chóng","Có thể gửi kèm tệp","Ít tốn kém"],
+["Kể tên thiết bị kết nối không dây?","Bộ định tuyến","Máy tính để bàn","Điện thoại di động","Bộ chuyển mạch"],
+["Trong các đặc điểm dưới đây, đặc điểm nào không phải là ưu điểm của phương thức liên lạc bằng thư viết tay?","Có thể gửi một thư cho nhiều người","Không có nguy cơ bị virus máy tính xâm nhập","Có thể tới những vùng sâu, vùng xa không có kết nối mạng","Không bị làm phiền bởi thư rác"],
+["Để tìm kiếm thông tin về thời tiết tại Đà Nẵng ngày hôm nay, em sử dụng từ khóa nào sau đây để thu hẹp phạm vi tìm kiếm?","“Thời tiết Đà Nẵng hôm nay”","Thời tiết Đà Nẵng","Thời tiết tại Đà Nẵng ngày hôm nay","“Thời tiết” + “Đà Nẵng” + “hôm nay”"],
+["Thư điện tử có hạn chế nào sau đây so với hình thức gửi thư khác?","Phải phòng tránh virus, thư rác","Chi phí cao","Không gửi đồng thời được cho nhiều người.","Thời gian gửi thư lâu"],
+["Dữ liệu trong máy tính được mã hóa thành dãy bit vì?","Máy tính chỉ làm việc với hai kí hiệu 0 và 1","Dãy bit chiếm ít dung lượng nhớ hơn","Dãy bit đáng tin cậy hơn","Dãy bit được xử lí dễ dàng hơn"],
+["Phương án nào sau đây nêu đúng khái niệm của World Wide Web?","Là mạng thông tin toàn cầu, liên kết các website trên Internet","Là tập hợp các trang web liên quan.","Một phần mềm máy tính có chức năng soạn thảo văn bản, trình chiếu và tính toán trên dữ liệu có sẵn","Một trò chơi máy tính cho phép người chơi một mình hoặc chơi theo nhóm trong cùng một thời điểm"],
+["Nghe bản tin dự báo thời tiết "Ngày mai trời có thể mưa", em sẽ xử lí thông tin và quyết định như thế nào?","Đi học mang theo áo mưa","Hẹn bạn Trang cùng đi học","Ăn sáng trước khi đến trường","Mặc đồng phục"],
+["Một MB xấp xỉ bao nhiêu byte?","Một triệu byte","Một nghìn tỉ byte","Một tỉ byte","Một nghìn byte"],
+["Trong trường hợp nào dưới đây mạng không dây tiện dụng hơn mạng có dây?","Trao đổi thông tin khi di chuyển","Trao đổi thông tin cần tính bảo mật cao","Trao đổi thông tin tốc độ cao","Trao đổi thông tin cần tính ổn định"],
+["Khả năng lưu trữ của một thiết bị nhớ là?","Dung lượng nhớ","Khối lượng nhớ","Năng lực nhớ","Thể tích nhớ"],
+["Kể tên các đặc điểm chính của Internet?","Tính toàn cầu, tính tương tác, tính dễ tiếp cận, tính không chủ sở hữu","Tính toàn cầu, tính tương tác, tính dễ tiếp cận, tính cập nhật","Tính toàn cầu, tính tương tác, tính dễ tiếp cận","Tính toàn cầu, tính tương tác, tính dễ tiếp cận, tính đa dạng."],
+["Phát biểu nào sau đây không chính xác?","Mạng không dây nhanh và ổn định hơn mạng có dây.","Mạng không dây thường được sử dụng cho các thiết bị di động như máy tính bảng, điện thoại,..","Mạng không dây dễ dàng lắp đặt hơn vì không cần khoan đục và lắp đặt đường dây.","Mạng không dây thuận tiện cho những người di chuyển nhiều."],
+["Trình bày cú pháp địa chỉ thư điện tử tổng quát:","<Tên đăng nhập>@<Tên chủ hộp lưu máy thư>","<lop9b> @ <yahoo.com>","..<Tên đăng nhập> @ <gmail.com","<Tên đăng nhập>@ <gmail.com.vn>"],
+["Đơn vị nhỏ nhất trong các đơn vị đo thông tin là gì?","B","KB","GB","MB"],
+["Thông tin trên Internet được tổ chức như thế nào?","Thành các trang siêu văn bản kết nối với nhau bởi các liên kết","Tương tự như thông tin trong cuốn sách.","Thành từng văn bản rời rạc.","Một cách tuỳ ý"],
+["Trang web còn gọi là trang gì?","Siêu văn bản","Website","Trang mạng","Trang hình ảnh"],
+["Khi di chuyển vào liên kết, con trỏ chuột thường chuyển thành hình gì?","bàn tay","ngôi nhà","mũi tên","Một đáp án khác"],
+["Làm thế nào để kết nối Internet?","Người dùng đăng kí với một nhà cung cấp dịch vụ Internet (ISP) để được hỗ trợ cài đặt và cấp quyền truy cập Internet","Người dùng đăng kí với một nhà cung cấp dịch vụ Internet để được hỗ trợ cài đặt Internet","Người dùng đăng kí với một nhà cung cấp dịch vụ Internet để được cấp quyền truy cập Internet","Wi-Fi"],
+["Internet là mạng:","Kết nối nhiều mạng máy tính trên phạm vi toàn cầu","Kết nối hai máy tính với nhau","Kết nối các máy tính trong một thành phố","Kết nối các máy tính trong một nước"],
+["Thao tác ghi nhớ và cất giữ tài liệu của con người được xếp vào hoạt động nào trong quá trình xử lí thông tin?","Lưu trữ","Thu nhận.","Xử lí.","Truyền."],
+["Một mạng máy tính gồm:","hai hoặc nhiều máy tính được kết nối với nhau.","tối thiểu năm máy tính được liên kết với nhau.","một số máy tính bàn.","tất cả các máy tính trên thế giới."],
+["Vật nào sau đây được gọi là vật mang thông tin:","Tấm bảng, đèn giao thông, USB.","Tín hiệu đèn giao thông đổi màu, hôm nay trời nắng.","Đi qua đường, con số, văn bản, hình ảnh trên ti vi.","Hình ảnh trên ti vi, hôm nay trời nắng."],
+["Em cần biết thông tin gì của người mà em muốn gửi thư điện tử cho họ?","Địa chỉ thư điện tử.","Địa chỉ nơi ở.","Mật khẩu thư.","Loại máy tính đang dùng."]
+];
+const essay=[
+["Câu 1. Thư điện tử có dạng như thế nào? Hãy giải thích phát biểu “Mỗi địa chỉ thư điện tử là duy nhất trên phạm vi toàn cầu”.","Địa chỉ thư điện tử có dạng: <tên đăng nhập>@<địa chỉ dịch vụ thư điện tử (tên máy chủ lưu hộp thư)>.\nMỗi địa chỉ là duy nhất trên toàn cầu vì không có hai hộp thư nào trùng nhau hoàn toàn cả phần tên đăng nhập và tên miền dịch vụ, giúp hệ thống chuyển thư chính xác đến đúng người nhận mà không bị nhầm lẫn."],
+["Câu 2. Nêu các hoạt động cơ bản trong quá trình xử lí thông tin?","Quá trình xử lí thông tin gồm 4 hoạt động cơ bản: Thu nhận thông tin, Lưu trữ thông tin, Xử lí thông tin, và Truyền (trao đổi) thông tin."],
+["Câu 3. Trình bày khái niệm trình duyệt? Kể tên 3 trình duyệt phổ biến mà em biết?","Trình duyệt (trình duyệt web) là phần mềm giúp người sử dụng truy cập và xem các trang web trên Internet.\n3 trình duyệt phổ biến: Google Chrome, Microsoft Edge, Mozilla Firefox (hoặc Safari, Cốc Cốc)."],
+["Câu 4. Một thẻ nhớ 2GB chứa được khoảng bao nhiêu bản nhạc? Biết rằng mỗi bản nhạc có dung lượng khoảng 4MB.","Đổi: 2 GB = 2 × 1024 MB = 2048 MB (hoặc tính xấp xỉ 2 GB ≈ 2000 MB).\nSố bản nhạc chứa được khoảng: 2048 : 4 = 512 bản nhạc (hoặc xấp xỉ 2000 : 4 = 500 bản nhạc)."],
+["Câu 5. Em hãy nêu các bước cần thực hiện để truy cập YouTube, xem hướng dẫn cách làm nộm dưa chuột.","1. Mở trình duyệt web (ví dụ: Google Chrome).\n2. Gõ địa chỉ youtube.com vào thanh địa chỉ rồi nhấn Enter.\n3. Tại ô tìm kiếm của YouTube, gõ từ khóa “cách làm nộm dưa chuột” rồi nhấn Enter.\n4. Nhấn chọn vào một video hướng dẫn phù hợp trong danh sách kết quả để xem."],
+["Câu 6. Em hãy giải thích tại sao Internet lại được sử dụng rộng rãi và ngày càng phát triển?","Vì Internet có tính toàn cầu (kết nối mọi người khắp nơi), tính tương tác cao, tính dễ tiếp cận (tìm kiếm, chia sẻ thông tin nhanh chóng), kho thông tin đa dạng và phục vụ nhiều nhu cầu thiết thực như học tập, làm việc, giải trí, liên lạc với chi phí hợp lí."]
+];
+const mix=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
+const app=document.getElementById('app');let qs,i,score;
+function el(tag,text,cls,parent=app){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;parent.append(e);return e}
+function start(){
+ qs=mix(mc).map(([q,a,...w])=>({q,o:mix([a,...w]),a}));
+ i=score=0;show()}
+function show(){
+ app.innerHTML='';scrollTo(0,0);
+ if(i===qs.length)return end();
+ const x=qs[i];el('small',`Câu ${i+1}/${qs.length} · Đúng ${score}`);
+ const c=el('div','','card');
+ el('b',x.q,'',c);
+ x.o.forEach(o=>{const b=el('button',o);b.onclick=()=>{
+  const bs=[...app.querySelectorAll('button')];
+  bs.forEach(k=>{k.disabled=true;if(k.textContent===x.a)k.className='ok'});
+  if(o===x.a)score++;else b.className='no';
+  el('button',i+1<qs.length?'Câu tiếp theo →':'Xem kết quả','main').onclick=()=>{i++;show()}}});
+ el('button','↺ Làm lại từ đầu').onclick=start}
+function end(){
+ el('div',`🎉 Em đúng ${score}/${qs.length} câu (${(score/qs.length*10).toFixed(1)} điểm)`,'card');
+ el('button','↺ Làm lại từ đầu','main').onclick=start;
+ el('h1','✍️ Ôn tự luận (gợi ý trả lời)');
+ essay.forEach(([q,a])=>{const c=el('div','','card');el('b',q,'',c);const d=el('details','','',c);el('summary','Xem gợi ý','',d);a.split('\n').forEach(line=>el('p',line,'',d))})}
+start();
+</script>
+</body>
+</html>
